@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق شيخي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #2E7D32;
+      --green-dark: #1B5E20;
+      --gold: #C9A227;
+      --ink: #1f2933;
+      --muted: #5b6773;
+      --line: #e5e9ec;
+      --bg: #f7f9f8;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: #fff;
+      padding: 48px 20px 36px;
+      text-align: center;
+    }
+    .hero .logo {
+      font-size: 40px;
+      margin-bottom: 8px;
+    }
+    .hero h1 { margin: 0; font-size: 26px; font-weight: 700; }
+    .hero p { margin: 8px 0 0; opacity: .9; font-size: 14px; }
+    .wrap {
+      max-width: 820px;
+      margin: -24px auto 60px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 26px;
+      box-shadow: 0 6px 24px rgba(27,94,32,.06);
+    }
+    .updated {
+      display: inline-block;
+      background: rgba(46,125,50,.08);
+      color: var(--green-dark);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .intro { color: var(--muted); font-size: 15.5px; }
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 34px 0 12px;
+      padding-right: 12px;
+      border-right: 4px solid var(--gold);
+      color: var(--green-dark);
+    }
+    ul { padding-right: 22px; margin: 10px 0; }
+    li { margin: 6px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 15px;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+    th, td {
+      text-align: right;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      background: rgba(46,125,50,.07);
+      color: var(--green-dark);
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+    .highlight {
+      background: rgba(201,162,39,.10);
+      border: 1px solid rgba(201,162,39,.35);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-weight: 600;
+      margin: 14px 0;
+    }
+    .contact {
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+    .contact a { color: var(--green); font-weight: 600; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 24px 16px 40px;
+    }
+    @media (max-width: 520px) {
+      .card { padding: 22px 18px; }
+      .hero h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="logo">📖</div>
+    <h1>سياسة الخصوصية</h1>
+    <p>تطبيق شيخي — لإدارة دور تحفيظ القرآن الكريم</p>
+  </header>
+
+  <main class="wrap">
+    <div class="card">
+      <span class="updated">آخر تحديث: 14 يوليو 2026</span>
+      <p class="intro">
+        مرحباً بك في تطبيق <strong>شيخي</strong> لإدارة دور تحفيظ القرآن الكريم.
+        خصوصيتك أمانة لدينا، وتوضح هذه السياسة البيانات التي نجمعها وكيف نستخدمها ونحميها.
+      </p>
+
+      <h2>1. البيانات التي نجمعها</h2>
+      <table>
+        <thead>
+          <tr><th>البيان</th><th>الغرض</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>رقم الهاتف</td><td>إنشاء الحساب وتسجيل الدخول عبر رمز التحقق (OTP)</td></tr>
+          <tr><td>الاسم</td><td>التعريف داخل الدار (قوائم الطلاب، الشهادات، الإشعارات)</td></tr>
+          <tr><td>بيانات الاستخدام التعليمية</td><td>مواعيد التسميع ونتائجه، الحضور، الشهادات — وهي جوهر خدمة التطبيق</td></tr>
+          <tr><td>معرّف الجهاز للإشعارات (FCM Token)</td><td>إرسال إشعارات المواعيد والنتائج (اختياري — يمكن رفض إذن الإشعارات)</td></tr>
+        </tbody>
+      </table>
+      <p>لا نجمع: الموقع الجغرافي، جهات الاتصال، الصور، أو أي بيانات لا تلزم الخدمة.</p>
+
+      <h2>2. كيف نستخدم البيانات</h2>
+      <ul>
+        <li>تشغيل وظائف التطبيق الأساسية (إدارة الحلقات والتسميع والشهادات).</li>
+        <li>إرسال رسالة SMS تحتوي رمز التحقق عند تسجيل الدخول.</li>
+        <li>إرسال إشعارات متعلقة بنشاطك داخل الدار.</li>
+      </ul>
+      <div class="highlight">لا نبيع بياناتك ولا نشاركها مع أي طرف ثالث لأغراض تسويقية إطلاقاً.</div>
+
+      <h2>3. من يرى بياناتك داخل التطبيق</h2>
+      <p>
+        بياناتك التعليمية (النتائج، الحضور) مرئية فقط لإدارة الدار التي انضممت إليها ومشايخها،
+        ولولي أمرك إن كان حسابه مرتبطاً بك. الدور الأخرى لا ترى بياناتك.
+      </p>
+
+      <h2>4. مزودو الخدمة</h2>
+      <p>نستخدم مزودين تقنيين لتشغيل الخدمة، وتقتصر مشاركتهم على ما يلزم تقنياً:</p>
+      <ul>
+        <li><strong>مزود الرسائل النصية</strong>: يستلم رقم هاتفك لإرسال رمز التحقق.</li>
+        <li><strong>Google Firebase</strong>: لإيصال الإشعارات الفورية.</li>
+        <li><strong>مزود الاستضافة وقاعدة البيانات</strong>: تخزين مشفر أثناء النقل.</li>
+      </ul>
+
+      <h2>5. حماية البيانات</h2>
+      <ul>
+        <li>الاتصال بالخادم مشفر بالكامل عبر HTTPS.</li>
+        <li>رموز التحقق (OTP) تُخزن مجزأة (hashed) ولا يمكن قراءتها حتى من فريق التطوير.</li>
+        <li>جلسات الدخول محمية بـ tokens قصيرة العمر قابلة للإبطال.</li>
+        <li>الوصول لقاعدة البيانات مقيد ومحمي بكلمات سر قوية.</li>
+      </ul>
+
+      <h2>6. الاحتفاظ بالبيانات وحذفها</h2>
+      <ul>
+        <li>تبقى بياناتك ما دام حسابك نشطاً في الدار.</li>
+        <li>يمكنك طلب حذف حسابك وبياناتك نهائياً بالتواصل معنا على البريد أدناه، وسنحذفها خلال 30 يوماً.</li>
+        <li>عند إزالتك من الدار يتوقف وصول إدارتها لملفك.</li>
+      </ul>
+
+      <h2>7. خصوصية الأطفال</h2>
+      <p>
+        التطبيق موجّه لطلاب دور التحفيظ بمختلف الأعمار. حسابات الطلاب دون السن القانونية
+        تُنشأ وتُدار من قبل إدارة الدار أو ولي الأمر، ولا نجمع من الأطفال أي بيانات تتجاوز
+        ما ذُكر في هذه السياسة.
+      </p>
+
+      <h2>8. التغييرات على هذه السياسة</h2>
+      <p>عند أي تعديل جوهري سنخطرك داخل التطبيق. استمرارك في الاستخدام بعد التعديل يعني موافقتك.</p>
+
+      <h2>9. التواصل</h2>
+      <div class="contact">
+        <p>لأي استفسار أو طلب متعلق بالخصوصية:</p>
+        <ul>
+          <li>البريد الإلكتروني: <a href="mailto:rafat.b.ahmad@gmail.com">rafat.b.ahmad@gmail.com</a></li>
+          <li>أو افتح Issue على مستودع المشروع في GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>© تطبيق شيخي — جميع الحقوق محفوظة</footer>
+</body>
+</html>
